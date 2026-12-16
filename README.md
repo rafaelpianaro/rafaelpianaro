@@ -1,7 +1,8 @@
 <h1 align="center">Hi there, I'm Rafael Pianaro! 👋</h1>
 <h3 align="center">Full Stack Developer</h3>
 <p align="center">
-  <a href="https://rafaelpianaro.vercel.app/" target="_blank">🎢 Portfolio</a> •
+  <!-- <a href="https://rafaelpianaro.vercel.app/" target="_blank">🎢 Portfolio</a> • -->
+  <a href="https://rafaelpianaro.com.br" target="_blank">🎢 Portfolio</a> •
   <a href="mailto:rafaelpianaro@gmail.com">📫 Email</a> •
   <a href="https://www.linkedin.com/in/rafael-pianaro-9a491a53/" target="_blank">🔗 LinkedIn</a>
 </p>
